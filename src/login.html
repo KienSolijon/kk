@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bamboo Basket</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container" id="container">
+
+    <div class="forms-container">
+        
+        <form class="form login-form">
+            <h2>Welcome Back</h2>
+            <input type="text" placeholder="Username" required>
+            <input type="password" placeholder="Password" required>
+            <a href="#" class="forgot">Forgot Password?</a>
+            <button type="submit">Login</button>
+            <p>Don’t have an account? <span onclick="swap()">Sign Up</span></p>
+        </form>
+
+        <form class="form signup-form">
+            <h2>Create Account</h2>
+            <input type="text" placeholder="Full Name" required>
+            <input type="email" placeholder="Email" required>
+            <input type="password" placeholder="Password" required>
+            <button type="submit">Join Now</button>
+            <p>Already a member? <span onclick="swap()">Login</span></p>
+        </form>
+
+    </div>
+
+    <div class="overlay-panel">
+        <div class="overlay-content">
+            <h1>Bamboo Basket</h1>
+            <p>Handcrafted with Nature 🌿</p>
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function swap() {
+        document.getElementById("container").classList.toggle("active");
+    }
+</script>
+
+</body>
+</html>
